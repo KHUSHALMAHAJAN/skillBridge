@@ -1,0 +1,138 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f5f7fc;
+    color: #172554;
+}
+
+header {
+    background-color: white;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.logo {
+    color: #075df5;
+    font-size: 28px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #172554;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: #075df5;
+}
+
+.dashboard {
+    padding: 40px 8%;
+    min-height: 80vh;
+}
+
+.dashboard h1 {
+    margin-bottom: 10px;
+}
+
+.welcome {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.profile-card {
+    background-color: white;
+    border: 1px solid #ddd;
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+
+
+.profile-info h2 {
+    margin-bottom: 12px;
+}
+
+.profile-info p {
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.edit-btn {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #075df5;
+    color: white;
+    padding: 10px 20px;
+    margin-top: 8px;
+}
+
+.skill-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.skill-card {
+    background-color: white;
+    border: 1px solid #ddd;
+    padding: 25px;
+    width: 50%;
+}
+
+.skill-card button {
+    display: block;
+    margin: 20px auto 0;
+    padding: 10px 25px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.skill-card button:hover {
+    background-color: #1d4ed8;
+}
+
+.skill-card h2 {
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.skill-card p {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.skill-card ul {
+    list-style: none;
+}
+
+.skill-card li {
+    background-color: #edf3ff;
+    border: 1px solid #cbdcff;
+    padding: 12px;
+    margin-bottom: 10px;
+}
+
+footer {
+    background-color: #10295e;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
